@@ -1,0 +1,2065 @@
+[
+  {
+    "group": "Кухня",
+    "category": "блюда на компанию",
+    "items": [
+      {
+        "title": "Пивной сет",
+        "descr": "идеально сочетается с Балтика Stout (Black Swan) и Балтика Helles (Тайная Комната)",
+        "price": "2450.0000",
+        "unit": ""
+      },
+      {
+        "title": "Мидии \"Дор блю\"",
+        "descr": "1000 г",
+        "price": "3350.0000",
+        "unit": ""
+      },
+      {
+        "title": "Мидии Маринара",
+        "descr": "1000 г",
+        "price": "3350.0000",
+        "unit": ""
+      },
+      {
+        "title": "Северные креветки на льду",
+        "descr": "800 г",
+        "price": "4550.0000",
+        "unit": ""
+      },
+      {
+        "title": "Салями ассорти",
+        "descr": "",
+        "price": "1750.0000",
+        "unit": ""
+      },
+      {
+        "title": "Ассорти жареных колбас",
+        "descr": "",
+        "price": "2650.0000",
+        "unit": ""
+      },
+      {
+        "title": "Курица гриль",
+        "descr": "Заказ с 18:00",
+        "price": "1850.0000",
+        "unit": ""
+      },
+      {
+        "title": "Крылья баффало",
+        "descr": "1000 г",
+        "price": "2380.0000",
+        "unit": ""
+      },
+      {
+        "title": "Крылья \"Свит Чили\"",
+        "descr": "1000 г",
+        "price": "2380.0000",
+        "unit": ""
+      },
+      {
+        "title": "Начос чили",
+        "descr": "",
+        "price": "1950.0000",
+        "unit": ""
+      },
+      {
+        "title": "Томленая лопатка ягненка",
+        "descr": "",
+        "price": "8500.0000",
+        "unit": ""
+      }
+    ]
+  },
+  {
+    "group": "Кухня",
+    "category": "холодные закуски",
+    "items": [
+      {
+        "title": "Тартар с каперсами и пармезаном",
+        "descr": "",
+        "price": "990.0000",
+        "unit": ""
+      },
+      {
+        "title": "Северные креветки на льду",
+        "descr": "400г",
+        "price": "2400.0000",
+        "unit": ""
+      },
+      {
+        "title": "Ассорти сыров",
+        "descr": "",
+        "price": "950.0000",
+        "unit": ""
+      },
+      {
+        "title": "Маринованные оливки",
+        "descr": "",
+        "price": "770.0000",
+        "unit": ""
+      },
+      {
+        "title": "Дымный лосось",
+        "descr": "",
+        "price": "1550.0000",
+        "unit": ""
+      },
+      {
+        "title": "Морковь и сельдерей с соусом \"Блю Чиз\"",
+        "descr": "",
+        "price": "450.0000",
+        "unit": ""
+      },
+      {
+        "title": "Карпаччо из говядины",
+        "descr": "",
+        "price": "990.0000",
+        "unit": ""
+      },
+      {
+        "title": "Тартар из лосося",
+        "descr": "",
+        "price": "1250.0000",
+        "unit": ""
+      },
+      {
+        "title": "Ростбиф с чипсами",
+        "descr": "",
+        "price": "1050.0000",
+        "unit": ""
+      },
+      {
+        "title": "Сэндвич с ростбифом",
+        "descr": "",
+        "price": "1350.0000",
+        "unit": ""
+      },
+      {
+        "title": "Салями ассорти",
+        "descr": "",
+        "price": "1750.0000",
+        "unit": ""
+      },
+      {
+        "title": "Форшмак с багетом",
+        "descr": "",
+        "price": "800.0000",
+        "unit": ""
+      }
+    ]
+  },
+  {
+    "group": "Кухня",
+    "category": "салаты",
+    "items": [
+      {
+        "title": "Цезарь с курицей",
+        "descr": "",
+        "price": "950.0000",
+        "unit": ""
+      },
+      {
+        "title": "Цезарь с креветками",
+        "descr": "",
+        "price": "990.0000",
+        "unit": ""
+      },
+      {
+        "title": "Свежие овощи с сыром фета",
+        "descr": "",
+        "price": "950.0000",
+        "unit": ""
+      },
+      {
+        "title": "С ростбифом",
+        "descr": "",
+        "price": "1250.0000",
+        "unit": ""
+      },
+      {
+        "title": "С томатами и страчателлой",
+        "descr": "",
+        "price": "1150.0000",
+        "unit": ""
+      },
+      {
+        "title": "Зеленый салат с креветками, фенхелем",
+        "descr": "",
+        "price": "1350.0000",
+        "unit": ""
+      }
+    ]
+  },
+  {
+    "group": "Кухня",
+    "category": "горячие закуски",
+    "items": [
+      {
+        "title": "Баффало крылья",
+        "descr": "",
+        "price": "990.0000",
+        "unit": ""
+      },
+      {
+        "title": "\"Свит Чили\" крылья",
+        "descr": "",
+        "price": "990.0000",
+        "unit": ""
+      },
+      {
+        "title": "Куриные стрипсы",
+        "descr": "",
+        "price": "780.0000",
+        "unit": ""
+      },
+      {
+        "title": "Сырные палочки",
+        "descr": "",
+        "price": "650.0000",
+        "unit": ""
+      },
+      {
+        "title": "Креветки магаданские жареные",
+        "descr": "400 г",
+        "price": "2400.0000",
+        "unit": ""
+      },
+      {
+        "title": "Креветки Black Swan IPA",
+        "descr": "",
+        "price": "1150.0000",
+        "unit": ""
+      },
+      {
+        "title": "Чесночные гренки",
+        "descr": "",
+        "price": "650.0000",
+        "unit": ""
+      },
+      {
+        "title": "Картофельные шарики с чоризо",
+        "descr": "",
+        "price": "750.0000",
+        "unit": ""
+      },
+      {
+        "title": "Чипсы из свеклы и моркови",
+        "descr": "",
+        "price": "400.0000",
+        "unit": ""
+      },
+      {
+        "title": "Креветки пеперончино",
+        "descr": "",
+        "price": "950.0000",
+        "unit": ""
+      },
+      {
+        "title": "Начос кон карне",
+        "descr": "",
+        "price": "1050.0000",
+        "unit": ""
+      },
+      {
+        "title": "Дальневосточная корюшка с соусом тар-тар",
+        "descr": "",
+        "price": "990.0000",
+        "unit": ""
+      },
+      {
+        "title": "Командорский кальмар фри",
+        "descr": "",
+        "price": "750.0000",
+        "unit": ""
+      }
+    ]
+  },
+  {
+    "group": "Кухня",
+    "category": "супы",
+    "items": [
+      {
+        "title": "Бульон с пастрами",
+        "descr": "",
+        "price": "600.0000",
+        "unit": ""
+      },
+      {
+        "title": "Куриный с фрикадельками",
+        "descr": "",
+        "price": "500.0000",
+        "unit": ""
+      },
+      {
+        "title": "Солянка",
+        "descr": "",
+        "price": "690.0000",
+        "unit": ""
+      },
+      {
+        "title": "Окрошка с красной икрой",
+        "descr": "",
+        "price": "1150.0000",
+        "unit": ""
+      },
+      {
+        "title": "Пельмени из оленя",
+        "descr": "",
+        "price": "990.0000",
+        "unit": ""
+      },
+      {
+        "title": "Окрошка с ростбифом",
+        "descr": "",
+        "price": "750.0000",
+        "unit": ""
+      },
+      {
+        "title": "Окрошка с колбасой",
+        "descr": "",
+        "price": "650.0000",
+        "unit": ""
+      }
+    ]
+  },
+  {
+    "group": "Кухня",
+    "category": "горячее",
+    "items": [
+      {
+        "title": "Стейк рибай",
+        "descr": "",
+        "price": "4750.0000",
+        "unit": ""
+      },
+      {
+        "title": "Альтернативный стейк",
+        "descr": "",
+        "price": "1750.0000",
+        "unit": ""
+      },
+      {
+        "title": "Стейк стриплойн",
+        "descr": "",
+        "price": "2850.0000",
+        "unit": ""
+      },
+      {
+        "title": "Swan pie",
+        "descr": "",
+        "price": "1150.0000",
+        "unit": ""
+      },
+      {
+        "title": "Чизбургер",
+        "descr": "Дополнительно:<br />Котлета 500₽<br />Халапеньо 60 ₽<br />Сыр чеддер 100 ₽",
+        "price": "1150.0000",
+        "unit": ""
+      },
+      {
+        "title": "Cвиные ребра с картофелем фри",
+        "descr": "",
+        "price": "1250.0000",
+        "unit": ""
+      },
+      {
+        "title": "Куриный шницель с отварным картофелем",
+        "descr": "",
+        "price": "950.0000",
+        "unit": ""
+      },
+      {
+        "title": "Солодовый лосось и овощи из печи",
+        "descr": "",
+        "price": "2550.0000",
+        "unit": ""
+      },
+      {
+        "title": "Ассорти жареных колбас",
+        "descr": "",
+        "price": "2650.0000",
+        "unit": ""
+      },
+      {
+        "title": "Скумбрия из печи с картофельным кремом",
+        "descr": "",
+        "price": "950.0000",
+        "unit": ""
+      },
+      {
+        "title": "Паста с томленой говядиной",
+        "descr": "",
+        "price": "1150.0000",
+        "unit": ""
+      },
+      {
+        "title": "Бифштекс с картофельным кремом",
+        "descr": "",
+        "price": "1050.0000",
+        "unit": ""
+      },
+      {
+        "title": "Утка с кремом из печеных яблок",
+        "descr": "",
+        "price": "1250.0000",
+        "unit": ""
+      },
+      {
+        "title": "Запеченный картофель на углях с томленой говядиной",
+        "descr": "",
+        "price": "1200.0000",
+        "unit": ""
+      },
+      {
+        "title": "Запеченный картофель на углях с сельдью собственного посола",
+        "descr": "",
+        "price": "950.0000",
+        "unit": ""
+      },
+      {
+        "title": "Бургер из кабана с фуагра",
+        "descr": "",
+        "price": "1650.0000",
+        "unit": ""
+      },
+      {
+        "title": "Томленая лопатка ягненка",
+        "descr": "",
+        "price": "8500.0000",
+        "unit": ""
+      },
+      {
+        "title": "Томленое мраморной ребро, рамейн гриль с пармезаном",
+        "descr": "",
+        "price": "2950.0000",
+        "unit": ""
+      },
+      {
+        "title": "Фиш &amp; Чипс",
+        "descr": "",
+        "price": "1200.0000",
+        "unit": ""
+      }
+    ]
+  },
+  {
+    "group": "Кухня",
+    "category": "гарниры",
+    "items": [
+      {
+        "title": "Овощи из печи",
+        "descr": "",
+        "price": "700.0000",
+        "unit": ""
+      },
+      {
+        "title": "Картофель фри с пармезаном и трюфельным маслом",
+        "descr": "",
+        "price": "500.0000",
+        "unit": ""
+      },
+      {
+        "title": "Свежие овощи",
+        "descr": "",
+        "price": "650.0000",
+        "unit": ""
+      },
+      {
+        "title": "Картофельный крем",
+        "descr": "",
+        "price": "400.0000",
+        "unit": ""
+      },
+      {
+        "title": "Батат фри с пармезаном",
+        "descr": "",
+        "price": "600.0000",
+        "unit": ""
+      }
+    ]
+  },
+  {
+    "group": "Кухня",
+    "category": "снеки",
+    "items": [
+      {
+        "title": "Миндаль",
+        "descr": "",
+        "price": "350.0000",
+        "unit": ""
+      },
+      {
+        "title": "Джерки из мраморной говядины",
+        "descr": "",
+        "price": "450.0000",
+        "unit": ""
+      }
+    ]
+  },
+  {
+    "group": "Кухня",
+    "category": "десерты",
+    "items": [
+      {
+        "title": "Шоколадный фондан с черной смородиной и мороженым",
+        "descr": "",
+        "price": "650.0000",
+        "unit": ""
+      },
+      {
+        "title": "Маковый торт с вишней",
+        "descr": "",
+        "price": "600.0000",
+        "unit": ""
+      },
+      {
+        "title": "Мороженое в ассортименте",
+        "descr": "Ваниль<br />Шоколад",
+        "price": "300.0000",
+        "unit": ""
+      },
+      {
+        "title": "Баскский чизкейк",
+        "descr": "",
+        "price": "650.0000",
+        "unit": ""
+      },
+      {
+        "title": "Торт со свежими ягодами",
+        "descr": "",
+        "price": "600.0000",
+        "unit": ""
+      },
+      {
+        "title": "Брауни-чиз",
+        "descr": "",
+        "price": "650.0000",
+        "unit": ""
+      }
+    ]
+  },
+  {
+    "group": "Кухня",
+    "category": "свежий хлеб",
+    "items": [
+      {
+        "title": "Булка тартин",
+        "descr": "",
+        "price": "850.0000",
+        "unit": ""
+      },
+      {
+        "title": "Булка бриошь",
+        "descr": "",
+        "price": "850.0000",
+        "unit": ""
+      },
+      {
+        "title": "Тартин с оливковым маслом",
+        "descr": "",
+        "price": "450.0000",
+        "unit": ""
+      }
+    ]
+  },
+  {
+    "group": "Пиво",
+    "category": "разливное пиво",
+    "items": [
+      {
+        "title": "The Black Swan medium dry cider",
+        "descr": "",
+        "price": "460.0000",
+        "unit": ""
+      },
+      {
+        "title": "Балтика Stout",
+        "descr": "",
+        "price": "360.0000",
+        "unit": ""
+      },
+      {
+        "title": "Session Black Swan IPA",
+        "descr": "",
+        "price": "360.0000",
+        "unit": ""
+      },
+      {
+        "title": "Ballantine Stout",
+        "descr": "Stout,&nbsp;Россия<br /><br /><br />",
+        "price": "360.0000",
+        "unit": ""
+      },
+      {
+        "title": "Ballantine Ale",
+        "descr": "Ale,&nbsp;Россия<br /><br />",
+        "price": "360.0000",
+        "unit": ""
+      },
+      {
+        "title": "Guinness",
+        "descr": "<strong>*наличие и стоимость уточняйте у официанта</strong>",
+        "price": "690.0000",
+        "unit": ""
+      },
+      {
+        "title": "Blanche de Bruxelles",
+        "descr": "",
+        "price": "630.0000",
+        "unit": ""
+      },
+      {
+        "title": "Rouge de Bruxelles",
+        "descr": "",
+        "price": "660.0000",
+        "unit": ""
+      },
+      {
+        "title": "Petrus Flanders",
+        "descr": "",
+        "price": "630.0000",
+        "unit": ""
+      },
+      {
+        "title": "Black Swan Pils",
+        "descr": "",
+        "price": "360.0000",
+        "unit": ""
+      },
+      {
+        "title": "Stiegl Goldbrau",
+        "descr": "",
+        "price": "590.0000",
+        "unit": ""
+      },
+      {
+        "title": "Timmermans Kriek",
+        "descr": "",
+        "price": "630.0000",
+        "unit": ""
+      },
+      {
+        "title": "Black Swan Lager",
+        "descr": "",
+        "price": "360.0000",
+        "unit": ""
+      },
+      {
+        "title": "Complot IPA",
+        "descr": "",
+        "price": "590.0000",
+        "unit": ""
+      },
+      {
+        "title": "Shnitzlbaumer Lager Hell",
+        "descr": "",
+        "price": "590.0000",
+        "unit": ""
+      },
+      {
+        "title": "Hofbrauhaus Traunstein",
+        "descr": "",
+        "price": "590.0000",
+        "unit": ""
+      },
+      {
+        "title": "Estrella Damm",
+        "descr": "",
+        "price": "560.0000",
+        "unit": ""
+      },
+      {
+        "title": "Stiegl Weisse",
+        "descr": "",
+        "price": "590.0000",
+        "unit": ""
+      },
+      {
+        "title": "Rye River Irish Red Ale",
+        "descr": "",
+        "price": "590.0000",
+        "unit": ""
+      },
+      {
+        "title": "Kilkenny",
+        "descr": "",
+        "price": "790.0000",
+        "unit": ""
+      },
+      {
+        "title": "Eventide Irish Stout",
+        "descr": "",
+        "price": "560.0000",
+        "unit": ""
+      },
+      {
+        "title": "Inedit Damm",
+        "descr": "",
+        "price": "630.0000",
+        "unit": ""
+      },
+      {
+        "title": "Palm",
+        "descr": "",
+        "price": "590.0000",
+        "unit": ""
+      }
+    ]
+  },
+  {
+    "group": "Пиво",
+    "category": "бутылочное пиво",
+    "items": [
+      {
+        "title": "Балтика Брю Брюн",
+        "descr": "Тёмный бельгийский эль, Алк. 6,5%",
+        "price": "610.0000",
+        "unit": ""
+      },
+      {
+        "title": "Балтика Брю Ипа",
+        "descr": "Классический Ipa, АЛК 7,2%",
+        "price": "610.0000",
+        "unit": ""
+      },
+      {
+        "title": "Балтика Русский Имперский Стаут",
+        "descr": "Тёмный нефильтрованный стаут, Алк 8,0%",
+        "price": "610.0000",
+        "unit": "MLT"
+      },
+      {
+        "title": "Einsidler Schwarzbier",
+        "descr": "",
+        "price": "780.0000",
+        "unit": "MLT"
+      },
+      {
+        "title": "Van Steenberge \"Fourchette\"",
+        "descr": "",
+        "price": "930.0000",
+        "unit": "MLT"
+      },
+      {
+        "title": "St. Feuillien Quadruple",
+        "descr": "",
+        "price": "870.0000",
+        "unit": "MLT"
+      },
+      {
+        "title": "Einsidler Weissbier",
+        "descr": "",
+        "price": "780.0000",
+        "unit": "MLT"
+      },
+      {
+        "title": "Petrus Dubbel",
+        "descr": "",
+        "price": "790.0000",
+        "unit": "MLT"
+      },
+      {
+        "title": "Cornelissen Luxury Lager",
+        "descr": "",
+        "price": "750.0000",
+        "unit": ""
+      },
+      {
+        "title": "Eggenberg Samichlaus Classic",
+        "descr": "",
+        "price": "950.0000",
+        "unit": ""
+      },
+      {
+        "title": "St. Feuillien Grand Cru",
+        "descr": "",
+        "price": "5900.0000",
+        "unit": ""
+      }
+    ]
+  },
+  {
+    "group": "Пиво",
+    "category": "безалкогольное пиво",
+    "items": [
+      {
+        "title": "Nittenauer Weissbier Alkoholfrei",
+        "descr": "",
+        "price": "750.0000",
+        "unit": ""
+      },
+      {
+        "title": "Eggenberg Freibier",
+        "descr": "",
+        "price": "600.0000",
+        "unit": ""
+      },
+      {
+        "title": "Guinness AF",
+        "descr": "",
+        "price": "850.0000",
+        "unit": ""
+      },
+      {
+        "title": "Nittenauer Le Chauffer Free IPA",
+        "descr": "",
+        "price": "600.0000",
+        "unit": ""
+      },
+      {
+        "title": "Балтика 0",
+        "descr": "Безалкокольный пилснер",
+        "price": "500.0000",
+        "unit": ""
+      },
+      {
+        "title": "Cider Nympho",
+        "descr": "",
+        "price": "600.0000",
+        "unit": ""
+      }
+    ]
+  },
+  {
+    "group": "Пиво",
+    "category": "сидр",
+    "items": [
+      {
+        "title": "Galipette",
+        "descr": "",
+        "price": "790.0000",
+        "unit": ""
+      },
+      {
+        "title": "Carmilla",
+        "descr": "",
+        "price": "550.0000",
+        "unit": ""
+      },
+      {
+        "title": "Dickiy Crest",
+        "descr": "",
+        "price": "750.0000",
+        "unit": ""
+      },
+      {
+        "title": "Stowford Press",
+        "descr": "",
+        "price": "800.0000",
+        "unit": ""
+      },
+      {
+        "title": "Eden Sin",
+        "descr": "",
+        "price": "2400.0000",
+        "unit": ""
+      },
+      {
+        "title": "Bride",
+        "descr": "",
+        "price": "3300.0000",
+        "unit": ""
+      },
+      {
+        "title": "Virtus Amoris",
+        "descr": "",
+        "price": "4100.0000",
+        "unit": ""
+      }
+    ]
+  },
+  {
+    "group": "Коктейли",
+    "category": "коктейли",
+    "items": [
+      {
+        "title": "Boulevardier",
+        "descr": "Bourbon, Martini Reserva Speciale Bitter, Martini Rosso",
+        "price": "850.0000",
+        "unit": ""
+      },
+      {
+        "title": "Old fashioned",
+        "descr": "Bourbon, Cane Sugar, Angostura Bitter, Soda",
+        "price": "850.0000",
+        "unit": ""
+      },
+      {
+        "title": "Whiskey sour",
+        "descr": "Whisky Dewars Caribbean Smooth 8 y.e., Sugar Syrup, Lime,Egg White",
+        "price": "850.0000",
+        "unit": ""
+      },
+      {
+        "title": "Negroni",
+        "descr": "Bombay Sapphire, Vermouth Riserva Speciale Bitter, Martini Rosso",
+        "price": "850.0000",
+        "unit": ""
+      },
+      {
+        "title": "Bramble",
+        "descr": "Bombay Sapphire, Creme de Mure, Lemon Juice",
+        "price": "850.0000",
+        "unit": ""
+      },
+      {
+        "title": "Irish grog",
+        "descr": "Irish Whiskey, Sugar Syrup, Lemon Juice, Spice",
+        "price": "850.0000",
+        "unit": ""
+      },
+      {
+        "title": "Passion Sour",
+        "descr": "Passion Whiskey Dewar's, Sour Mix, Egg White",
+        "price": "850.0000",
+        "unit": ""
+      },
+      {
+        "title": "White Russian",
+        "descr": "Vodka, Coffe Liqueur, Fresh Cream",
+        "price": "850.0000",
+        "unit": ""
+      },
+      {
+        "title": "Old Cuban",
+        "descr": "Rum, Lime Juice, Sugar Syrup, Angostura Bitter, Sparkling Wine, Mint Leaves",
+        "price": "850.0000",
+        "unit": ""
+      },
+      {
+        "title": "Paper Plane",
+        "descr": "",
+        "price": "850.0000",
+        "unit": ""
+      },
+      {
+        "title": "Penicillin",
+        "descr": "Dewar's 8, Ginger Syrup, Lemon Juice, Honey, Peated Whisky",
+        "price": "850.0000",
+        "unit": ""
+      },
+      {
+        "title": "Gimlet",
+        "descr": "Gin, Lime Juice, Sugar Syrup",
+        "price": "850.0000",
+        "unit": ""
+      },
+      {
+        "title": "White Lady",
+        "descr": "Gin, Triple Seс, Lemon Juice",
+        "price": "850.0000",
+        "unit": ""
+      },
+      {
+        "title": "Aviation",
+        "descr": "Gin, Maraschino, Liqueur Violette, Lemon Juice",
+        "price": "850.0000",
+        "unit": ""
+      },
+      {
+        "title": "Clover Club",
+        "descr": "Gin, Sugar Syrup, Raspberry, Lemon Juice, Egg White",
+        "price": "850.0000",
+        "unit": ""
+      },
+      {
+        "title": "Basil Smash",
+        "descr": "Gin, Sugar Syrup, Lemon Juice, Basil",
+        "price": "850.0000",
+        "unit": ""
+      },
+      {
+        "title": "Dewar's Smash",
+        "descr": "Dewar's 8 y.o. Sugar Syrup, Lemon Juice, Mint Leaves, Angostura Bitter",
+        "price": "850.0000",
+        "unit": ""
+      },
+      {
+        "title": "Martini Fiero &amp; Tonic",
+        "descr": "Martini Fiero, Tonic, Orange",
+        "price": "850.0000",
+        "unit": ""
+      },
+      {
+        "title": "Salty Elephant",
+        "descr": "Mamont Grapefruit, Grapefruit juice, Salt",
+        "price": "850.0000",
+        "unit": ""
+      },
+      {
+        "title": "Grapefruit Caipiroska",
+        "descr": "Mamont Grapefruit, Lime, Grapefruit, Sugar Syrup",
+        "price": "850.0000",
+        "unit": ""
+      },
+      {
+        "title": "Agovoni",
+        "descr": "Mezcal, Tequila, Cynar, Carpano Classico, Martini Riserva Speciale Bitter",
+        "price": "850.0000",
+        "unit": ""
+      }
+    ]
+  },
+  {
+    "group": "Коктейли",
+    "category": "коктейли \"Тайной комнаты\"",
+    "items": [
+      {
+        "title": "Hitachi Ice Tea",
+        "descr": "Blend of Long Island Iced Tea, Midori, Prosecco",
+        "price": "850.0000",
+        "unit": ""
+      },
+      {
+        "title": "Moscow Mule",
+        "descr": "Vodka Stolichnaya Kristal, Ginger Beer, Lime, Mint",
+        "price": "850.0000",
+        "unit": ""
+      },
+      {
+        "title": "Agovoni",
+        "descr": "Mezcal, Tequila, Cynar, Carpano Classico, Martini Riserva Speciale Bitter",
+        "price": "850.0000",
+        "unit": ""
+      },
+      {
+        "title": "Red Snapped",
+        "descr": "Gin Bombay Sapphire, Spicy Tomato, Juice",
+        "price": "850.0000",
+        "unit": ""
+      },
+      {
+        "title": "Bombay Saphire &amp; Tonic",
+        "descr": "Bombey Sapphire, Tonik, Orange",
+        "price": "850.0000",
+        "unit": ""
+      },
+      {
+        "title": "Salty Elephant",
+        "descr": "Mamont Grapefruit, Grapefruit juice, Salt",
+        "price": "850.0000",
+        "unit": ""
+      },
+      {
+        "title": "Grapefruit Caipiroska",
+        "descr": "Mamont Grapefruit, Lime, Grapefruit, Sugar Syrup",
+        "price": "850.0000",
+        "unit": ""
+      },
+      {
+        "title": "Martini Fiero &amp; Tonic",
+        "descr": "Martini Fiero, Tonic, Orange",
+        "price": "850.0000",
+        "unit": ""
+      },
+      {
+        "title": "Passion Sour",
+        "descr": "Passion Whiskey Dewar's, Sour Mix, Egg White",
+        "price": "850.0000",
+        "unit": ""
+      },
+      {
+        "title": "Spritz",
+        "descr": "Aperol, Prosecco,Soda",
+        "price": "850.0000",
+        "unit": ""
+      },
+      {
+        "title": "Bramble",
+        "descr": "Bombay Sapphire, Creme de Mure, Lemon Juice",
+        "price": "850.0000",
+        "unit": ""
+      },
+      {
+        "title": "Tom Collins Lemongrass",
+        "descr": "Gin Bombay Sapphire, Lemongrass, Lemon Juice, Soda",
+        "price": "850.0000",
+        "unit": ""
+      },
+      {
+        "title": "Negroni",
+        "descr": "Bombay Sapphire, Vermouth Riserva Speciale Bitter, Martini Rosso",
+        "price": "850.0000",
+        "unit": ""
+      },
+      {
+        "title": "Boulevardier",
+        "descr": "Bourbon, Martini Reserva Speciale Bitter, Martini Rosso",
+        "price": "850.0000",
+        "unit": ""
+      },
+      {
+        "title": "White Russian",
+        "descr": "Vodka, Coffe Liqueur, Fresh Cream",
+        "price": "850.0000",
+        "unit": ""
+      },
+      {
+        "title": "Old Cuban",
+        "descr": "Rum, Lime Juice, Sugar Syrup, Angostura Bitter, Sparkling Wine, Mint Leaves",
+        "price": "850.0000",
+        "unit": ""
+      },
+      {
+        "title": "Penicillin",
+        "descr": "Dewar's 8, Ginger Syrup, Lemon Juice, Honey, Peated Whisky",
+        "price": "850.0000",
+        "unit": ""
+      },
+      {
+        "title": "Gimlet",
+        "descr": "Gin, Lime Juice, Sugar Syrup",
+        "price": "850.0000",
+        "unit": ""
+      },
+      {
+        "title": "Old fashioned",
+        "descr": "Bourbon, Cane Sugar, Angostura Bitter, Soda",
+        "price": "850.0000",
+        "unit": ""
+      },
+      {
+        "title": "White Lady",
+        "descr": "Gin, Triple Seс, Lemon Juice",
+        "price": "850.0000",
+        "unit": ""
+      },
+      {
+        "title": "Clover Club",
+        "descr": "Gin, Sugar Syrup, Raspberry, Lemon Juice, Egg White",
+        "price": "850.0000",
+        "unit": ""
+      },
+      {
+        "title": "Basil Smash",
+        "descr": "Gin, Sugar Syrup, Lemon Juice, Basil",
+        "price": "850.0000",
+        "unit": ""
+      },
+      {
+        "title": "Dewar's Smash",
+        "descr": "Dewar's 8 y.o. Sugar Syrup, Lemon Juice, Mint Leaves, Angostura Bitter",
+        "price": "850.0000",
+        "unit": ""
+      },
+      {
+        "title": "Bee's Knees",
+        "descr": "Gin, Lemon Juice, Egg White, Honey",
+        "price": "850.0000",
+        "unit": ""
+      }
+    ]
+  },
+  {
+    "group": "Крепкий алкоголь",
+    "category": "биттер",
+    "items": [
+      {
+        "title": "Fernet Branca",
+        "descr": "",
+        "price": "550.0000",
+        "unit": ""
+      },
+      {
+        "title": "Campari",
+        "descr": "",
+        "price": "450.0000",
+        "unit": ""
+      },
+      {
+        "title": "Aperol",
+        "descr": "",
+        "price": "400.0000",
+        "unit": ""
+      },
+      {
+        "title": "Suze",
+        "descr": "",
+        "price": "600.0000",
+        "unit": ""
+      },
+      {
+        "title": "Martini Riserva Speciale Bitter",
+        "descr": "",
+        "price": "450.0000",
+        "unit": ""
+      }
+    ]
+  },
+  {
+    "group": "Крепкий алкоголь",
+    "category": "херес/порто/вермут",
+    "items": [
+      {
+        "title": "Jeres Fino",
+        "descr": "",
+        "price": "600.0000",
+        "unit": ""
+      },
+      {
+        "title": "Ruby Porto",
+        "descr": "",
+        "price": "650.0000",
+        "unit": ""
+      },
+      {
+        "title": "Martini Exyra Dry",
+        "descr": "",
+        "price": "300.0000",
+        "unit": ""
+      },
+      {
+        "title": "Martini Fiero",
+        "descr": "",
+        "price": "300.0000",
+        "unit": ""
+      },
+      {
+        "title": "Martini Bianco",
+        "descr": "",
+        "price": "300.0000",
+        "unit": ""
+      },
+      {
+        "title": "Martini Rosso",
+        "descr": "",
+        "price": "300.0000",
+        "unit": ""
+      },
+      {
+        "title": "Tawny Porto",
+        "descr": "",
+        "price": "650.0000",
+        "unit": ""
+      },
+      {
+        "title": "Churchill's Reserve Port",
+        "descr": "",
+        "price": "850.0000",
+        "unit": ""
+      }
+    ]
+  },
+  {
+    "group": "Крепкий алкоголь",
+    "category": "джин",
+    "items": [
+      {
+        "title": "Martin Miller's Original",
+        "descr": "",
+        "price": "900.0000",
+        "unit": ""
+      },
+      {
+        "title": "Bombay Sapphire",
+        "descr": "",
+        "price": "600.0000",
+        "unit": ""
+      },
+      {
+        "title": "Ukiyo Blossom",
+        "descr": "",
+        "price": "1100.0000",
+        "unit": ""
+      },
+      {
+        "title": "Roku",
+        "descr": "",
+        "price": "700.0000",
+        "unit": ""
+      },
+      {
+        "title": "Hokku",
+        "descr": "",
+        "price": "550.0000",
+        "unit": ""
+      }
+    ]
+  },
+  {
+    "group": "Крепкий алкоголь",
+    "category": "дистилляты",
+    "items": [
+      {
+        "title": "Vinas de Oro Pisco",
+        "descr": "",
+        "price": "650.0000",
+        "unit": ""
+      }
+    ]
+  },
+  {
+    "group": "Крепкий алкоголь",
+    "category": "водка",
+    "items": [
+      {
+        "title": "Schmidt Suprime",
+        "descr": "",
+        "price": "400.0000",
+        "unit": ""
+      },
+      {
+        "title": "Mamont Grapefruit",
+        "descr": "",
+        "price": "400.0000",
+        "unit": ""
+      },
+      {
+        "title": "Grey Goose",
+        "descr": "",
+        "price": "650.0000",
+        "unit": ""
+      },
+      {
+        "title": "Mamont",
+        "descr": "",
+        "price": "400.0000",
+        "unit": ""
+      }
+    ]
+  },
+  {
+    "group": "Крепкий алкоголь",
+    "category": "текила/мескаль",
+    "items": [
+      {
+        "title": "Rooster Rojo Anejo Smoked Pineapple",
+        "descr": "",
+        "price": "1100.0000",
+        "unit": ""
+      },
+      {
+        "title": "Koch El Mezcal Artesanal Espadin Elemental",
+        "descr": "",
+        "price": "850.0000",
+        "unit": ""
+      },
+      {
+        "title": "Los Tres Tonos Blanco",
+        "descr": "",
+        "price": "1050.0000",
+        "unit": ""
+      },
+      {
+        "title": "Los Tres Tonos Reposado",
+        "descr": "",
+        "price": "1150.0000",
+        "unit": ""
+      },
+      {
+        "title": "Los Tres Tonos Anejo",
+        "descr": "",
+        "price": "1800.0000",
+        "unit": ""
+      },
+      {
+        "title": "Corralejo Blanco",
+        "descr": "",
+        "price": "700.0000",
+        "unit": ""
+      },
+      {
+        "title": "Noble Coyote Espadin",
+        "descr": "",
+        "price": "1250.0000",
+        "unit": ""
+      },
+      {
+        "title": "El Tequileño Blanco",
+        "descr": "",
+        "price": "700.0000",
+        "unit": ""
+      },
+      {
+        "title": "Don Julio Anejo",
+        "descr": "",
+        "price": "1350.0000",
+        "unit": ""
+      },
+      {
+        "title": "Tequila Reserva 1800 Blanco",
+        "descr": "",
+        "price": "850.0000",
+        "unit": ""
+      },
+      {
+        "title": "Tequila Reserva 1800 Reposado",
+        "descr": "",
+        "price": "900.0000",
+        "unit": ""
+      },
+      {
+        "title": "400 Conejos Joven Mescal",
+        "descr": "",
+        "price": "950.0000",
+        "unit": ""
+      }
+    ]
+  },
+  {
+    "group": "Крепкий алкоголь",
+    "category": "абсент",
+    "items": [
+      {
+        "title": "Ordinaire",
+        "descr": "",
+        "price": "700.0000",
+        "unit": ""
+      }
+    ]
+  },
+  {
+    "group": "Крепкий алкоголь",
+    "category": "виски (Шотландия)",
+    "items": [
+      {
+        "title": "Cardhu 12 y.o.",
+        "descr": "",
+        "price": "1100.0000",
+        "unit": ""
+      },
+      {
+        "title": "Loch Lomond Reserve Blend",
+        "descr": "",
+        "price": "650.0000",
+        "unit": ""
+      },
+      {
+        "title": "Dewar's 8 Caribbean Smooth",
+        "descr": "",
+        "price": "600.0000",
+        "unit": ""
+      },
+      {
+        "title": "Glen Moray Sherry Cask Finish",
+        "descr": "",
+        "price": "850.0000",
+        "unit": ""
+      },
+      {
+        "title": "Monkey Shoulder",
+        "descr": "",
+        "price": "800.0000",
+        "unit": ""
+      },
+      {
+        "title": "Dewar's White Label",
+        "descr": "",
+        "price": "600.0000",
+        "unit": ""
+      },
+      {
+        "title": "Aberfeldy 12 y.o.",
+        "descr": "",
+        "price": "1000.0000",
+        "unit": ""
+      },
+      {
+        "title": "Torabhaig Legacy Cnoc Na Moine",
+        "descr": "",
+        "price": "1200.0000",
+        "unit": ""
+      },
+      {
+        "title": "Mossburn Signature Casks Speyside",
+        "descr": "",
+        "price": "800.0000",
+        "unit": ""
+      },
+      {
+        "title": "Laphroaig 10 y.o.",
+        "descr": "",
+        "price": "1400.0000",
+        "unit": ""
+      },
+      {
+        "title": "Lagavulin 16 y.o.",
+        "descr": "",
+        "price": "2400.0000",
+        "unit": ""
+      },
+      {
+        "title": "Glenfarclas 105",
+        "descr": "",
+        "price": "2000.0000",
+        "unit": ""
+      },
+      {
+        "title": "Aultmore 12 y.o.",
+        "descr": "",
+        "price": "1100.0000",
+        "unit": ""
+      },
+      {
+        "title": "Blackadder Black Snake Single Malt",
+        "descr": "",
+        "price": "1900.0000",
+        "unit": ""
+      },
+      {
+        "title": "Гастро-сет \"Открывай новое\"",
+        "descr": "*Dewar's Caribbean 8 y.o. подается с локальным специалитетом от шеф-повара",
+        "price": "600.0000",
+        "unit": ""
+      },
+      {
+        "title": "Ardbeg 10 y.o.",
+        "descr": "",
+        "price": "1400.0000",
+        "unit": ""
+      },
+      {
+        "title": "Macallan Double Cask 12 y.o.",
+        "descr": "",
+        "price": "1900.0000",
+        "unit": ""
+      },
+      {
+        "title": "Caisteal Chamuis",
+        "descr": "",
+        "price": "800.0000",
+        "unit": ""
+      },
+      {
+        "title": "Blackadder Black Snake Single Malt",
+        "descr": "",
+        "price": "1900.0000",
+        "unit": ""
+      },
+      {
+        "title": "Glencadam Reserva Oloroso Sherry Cask",
+        "descr": "",
+        "price": "1750.0000",
+        "unit": ""
+      },
+      {
+        "title": "Glendronach 12 y.o.",
+        "descr": "",
+        "price": "1600.0000",
+        "unit": ""
+      },
+      {
+        "title": "Loch Lomond Single Malt 12 y.o.",
+        "descr": "",
+        "price": "1000.0000",
+        "unit": ""
+      },
+      {
+        "title": "Talisker 10 y.o.",
+        "descr": "",
+        "price": "1250.0000",
+        "unit": ""
+      },
+      {
+        "title": "Lagavulin 16 y.o.",
+        "descr": "",
+        "price": "2400.0000",
+        "unit": ""
+      },
+      {
+        "title": "Murray McDavid Benchmark Benriach 8 y.o.",
+        "descr": "",
+        "price": "1650.0000",
+        "unit": ""
+      },
+      {
+        "title": "Aberfeldy 12 y.o.",
+        "descr": "",
+        "price": "1000.0000",
+        "unit": ""
+      },
+      {
+        "title": "Singleton 12 y.o.",
+        "descr": "",
+        "price": "1000.0000",
+        "unit": ""
+      },
+      {
+        "title": "Auchentoshan 12 y.o.",
+        "descr": "",
+        "price": "1000.0000",
+        "unit": ""
+      },
+      {
+        "title": "Macleod's Single Malt Whisky Island",
+        "descr": "",
+        "price": "750.0000",
+        "unit": ""
+      }
+    ]
+  },
+  {
+    "group": "Крепкий алкоголь",
+    "category": "виски (США)",
+    "items": [
+      {
+        "title": "Jack Daniel's Old №7",
+        "descr": "",
+        "price": "650.0000",
+        "unit": ""
+      },
+      {
+        "title": "Jim Beam",
+        "descr": "",
+        "price": "600.0000",
+        "unit": ""
+      },
+      {
+        "title": "Yellow Rose Harris County",
+        "descr": "",
+        "price": "1200.0000",
+        "unit": ""
+      },
+      {
+        "title": "Jack Daniel`s Bonded Rye",
+        "descr": "",
+        "price": "950.0000",
+        "unit": ""
+      }
+    ]
+  },
+  {
+    "group": "Крепкий алкоголь",
+    "category": "виски (Ирландия)",
+    "items": [
+      {
+        "title": "Born Irish",
+        "descr": "",
+        "price": "750.0000",
+        "unit": ""
+      },
+      {
+        "title": "Bushmills 10 y.o.",
+        "descr": "",
+        "price": "950.0000",
+        "unit": ""
+      },
+      {
+        "title": "Bushmills 14 y.o.",
+        "descr": "",
+        "price": "1450.0000",
+        "unit": ""
+      },
+      {
+        "title": "Teeling Small Batch",
+        "descr": "",
+        "price": "650.0000",
+        "unit": ""
+      },
+      {
+        "title": "Teeling Blackpitts",
+        "descr": "",
+        "price": "1000.0000",
+        "unit": ""
+      },
+      {
+        "title": "Fercullen 15 y.o.",
+        "descr": "",
+        "price": "1400.0000",
+        "unit": ""
+      },
+      {
+        "title": "Jameson",
+        "descr": "",
+        "price": "650.0000",
+        "unit": ""
+      },
+      {
+        "title": "Bagots Grain Game",
+        "descr": "",
+        "price": "600.0000",
+        "unit": ""
+      },
+      {
+        "title": "Whistler Imperial Stout Cask",
+        "descr": "",
+        "price": "1000.0000",
+        "unit": ""
+      },
+      {
+        "title": "Waterford Single Farm Origin Rathclogh",
+        "descr": "",
+        "price": "800.0000",
+        "unit": ""
+      },
+      {
+        "title": "Sailor’s Home The Haven",
+        "descr": "",
+        "price": "950.0000",
+        "unit": ""
+      }
+    ]
+  },
+  {
+    "group": "Крепкий алкоголь",
+    "category": "виски (Испания)",
+    "items": [
+      {
+        "title": "The English Whiskey Original",
+        "descr": "",
+        "price": "1800.0000",
+        "unit": ""
+      }
+    ]
+  },
+  {
+    "group": "Крепкий алкоголь",
+    "category": "виски (Япония)",
+    "items": [
+      {
+        "title": "Hatozaki Blended",
+        "descr": "",
+        "price": "750.0000",
+        "unit": ""
+      }
+    ]
+  },
+  {
+    "group": "Крепкий алкоголь",
+    "category": "ром",
+    "items": [
+      {
+        "title": "Legendario Elixir",
+        "descr": "",
+        "price": "700.0000",
+        "unit": ""
+      },
+      {
+        "title": "Oakheart Orginal",
+        "descr": "",
+        "price": "400.0000",
+        "unit": ""
+      },
+      {
+        "title": "Botucal Reserva Exclusiva",
+        "descr": "",
+        "price": "900.0000",
+        "unit": ""
+      },
+      {
+        "title": "Beach House White Spiced &amp; Fruity",
+        "descr": "",
+        "price": "600.0000",
+        "unit": ""
+      },
+      {
+        "title": "Ron Colon Salvadoreno 111 Proof",
+        "descr": "",
+        "price": "700.0000",
+        "unit": ""
+      },
+      {
+        "title": "The Demon's Share 6 y.o.",
+        "descr": "",
+        "price": "700.0000",
+        "unit": ""
+      }
+    ]
+  },
+  {
+    "group": "Крепкий алкоголь",
+    "category": "коньяк",
+    "items": [
+      {
+        "title": "Baron Otard VS",
+        "descr": "",
+        "price": "950.0000",
+        "unit": ""
+      },
+      {
+        "title": "Francois de Martignac VSOP",
+        "descr": "",
+        "price": "1100.0000",
+        "unit": ""
+      }
+    ]
+  },
+  {
+    "group": "Крепкий алкоголь",
+    "category": "арманьяк",
+    "items": []
+  },
+  {
+    "group": "Крепкий алкоголь",
+    "category": "кальвадос",
+    "items": [
+      {
+        "title": "Coquerei VS",
+        "descr": "",
+        "price": "750.0000",
+        "unit": ""
+      },
+      {
+        "title": "Coquerel VSOP",
+        "descr": "",
+        "price": "900.0000",
+        "unit": ""
+      },
+      {
+        "title": "Marquis d'Aguesseau VSOP",
+        "descr": "",
+        "price": "1650.0000",
+        "unit": ""
+      }
+    ]
+  },
+  {
+    "group": "Вино",
+    "category": "ликеры",
+    "items": [
+      {
+        "title": "Amaretto",
+        "descr": "",
+        "price": "450.0000",
+        "unit": ""
+      },
+      {
+        "title": "Maraschino",
+        "descr": "",
+        "price": "600.0000",
+        "unit": ""
+      },
+      {
+        "title": "Becherovka",
+        "descr": "",
+        "price": "550.0000",
+        "unit": ""
+      },
+      {
+        "title": "Jagermeister",
+        "descr": "",
+        "price": "550.0000",
+        "unit": ""
+      },
+      {
+        "title": "Jagermeister set 6",
+        "descr": "",
+        "price": "3000.0000",
+        "unit": ""
+      },
+      {
+        "title": "Amaro Ferro China Baliva",
+        "descr": "",
+        "price": "500.0000",
+        "unit": ""
+      },
+      {
+        "title": "Bayleys",
+        "descr": "",
+        "price": "600.0000",
+        "unit": ""
+      }
+    ]
+  },
+  {
+    "group": "Вино",
+    "category": "игристое вино",
+    "items": [
+      {
+        "title": "Martini Brut",
+        "descr": "Italy",
+        "price": "990.0000",
+        "unit": ""
+      },
+      {
+        "title": "Riesling Sekt Troken Ernst Ludwig",
+        "descr": "Germany",
+        "price": "990.0000",
+        "unit": ""
+      },
+      {
+        "title": "Champagne Brut Pierre Сourtois",
+        "descr": "France",
+        "price": "9900.0000",
+        "unit": ""
+      },
+      {
+        "title": "Prosecco Brut Carniceria Vino",
+        "descr": "",
+        "price": "990.0000",
+        "unit": ""
+      },
+      {
+        "title": "Prosecco Brut Rose Carniceria Vino",
+        "descr": "",
+        "price": "990.0000",
+        "unit": ""
+      }
+    ]
+  },
+  {
+    "group": "Вино",
+    "category": "белое вино",
+    "items": [
+      {
+        "title": "Gruner Veltliner Vision Huber",
+        "descr": "Австрия. Нижняя Австрия",
+        "price": "990.0000",
+        "unit": ""
+      },
+      {
+        "title": "Vinho Verde Alto Lima, Portugal",
+        "descr": "",
+        "price": "890.0000",
+        "unit": ""
+      },
+      {
+        "title": "Chardonnay Cloce du Charme Les Celliers Jean d'Alibert, France",
+        "descr": "",
+        "price": "890.0000",
+        "unit": ""
+      },
+      {
+        "title": "Riesling, Graf Johann IV",
+        "descr": "",
+        "price": "1090.0000",
+        "unit": ""
+      },
+      {
+        "title": "White Blend Carniceria Vino",
+        "descr": "",
+        "price": "960.0000",
+        "unit": ""
+      },
+      {
+        "title": "Sauvignon Blanc Arco Bay, N.Zealand",
+        "descr": "",
+        "price": "990.0000",
+        "unit": ""
+      }
+    ]
+  },
+  {
+    "group": "Вино",
+    "category": "красное вино",
+    "items": [
+      {
+        "title": "Bourgogne Pinot Noir Patriarche Père &amp; Fils, France",
+        "descr": "",
+        "price": "10900.0000",
+        "unit": ""
+      },
+      {
+        "title": "Semisam Shumrinka",
+        "descr": "Russia",
+        "price": "790.0000",
+        "unit": ""
+      },
+      {
+        "title": "Pinot Noir Le Grand Noir",
+        "descr": "France",
+        "price": "990.0000",
+        "unit": ""
+      },
+      {
+        "title": "Shiraz Stellenrust",
+        "descr": "",
+        "price": "1090.0000",
+        "unit": ""
+      },
+      {
+        "title": "Tempranillo The Gathering Storm Felix Solis, Spain",
+        "descr": "",
+        "price": "890.0000",
+        "unit": ""
+      },
+      {
+        "title": "Maibec Carniceria Vino",
+        "descr": "",
+        "price": "990.0000",
+        "unit": ""
+      }
+    ]
+  },
+  {
+    "group": "Безалкогольные",
+    "category": "безалкогольное вино",
+    "items": [
+      {
+        "title": "Riesling Sparkling Alcohol Free Hans Baer, Germany",
+        "descr": "",
+        "price": "790.0000",
+        "unit": ""
+      },
+      {
+        "title": "Riesling Alcohol Free Ernst Ludwig, Germany",
+        "descr": "",
+        "price": "790.0000",
+        "unit": ""
+      },
+      {
+        "title": "Cabernet Sauvignon Ôpia Sans Alcool Chavin",
+        "descr": "",
+        "price": "790.0000",
+        "unit": ""
+      }
+    ]
+  },
+  {
+    "group": "Безалкогольные",
+    "category": "безалкогольные напитки",
+    "items": [
+      {
+        "title": "Сок",
+        "descr": "",
+        "price": "350.0000",
+        "unit": ""
+      },
+      {
+        "title": "Свежевыжатый сок",
+        "descr": "",
+        "price": "500.0000",
+        "unit": ""
+      },
+      {
+        "title": "Cola",
+        "descr": "",
+        "price": "390.0000",
+        "unit": ""
+      },
+      {
+        "title": "Tonic",
+        "descr": "",
+        "price": "390.0000",
+        "unit": ""
+      },
+      {
+        "title": "Lemonade",
+        "descr": "",
+        "price": "450.0000",
+        "unit": ""
+      },
+      {
+        "title": "Acqua Pana / San Pellegrino",
+        "descr": "",
+        "price": "450.0000",
+        "unit": ""
+      }
+    ]
+  },
+  {
+    "group": "Безалкогольные",
+    "category": "горячие напитки",
+    "items": [
+      {
+        "title": "Эспрессо, американо",
+        "descr": "",
+        "price": "300.0000",
+        "unit": ""
+      },
+      {
+        "title": "Капучино, латте",
+        "descr": "",
+        "price": "400.0000",
+        "unit": ""
+      },
+      {
+        "title": "Чай листовой в ассортименте",
+        "descr": "",
+        "price": "400.0000",
+        "unit": ""
+      }
+    ]
+  }
+]
